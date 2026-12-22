@@ -1,6 +1,8 @@
 # STM32F4 Flight Controller PCB
 
 A custom flight controller PCB based on the STM32F405, designed for research.
+![PCB](drone2-render-1080x1080.png)
+![PCBback](drone2-render-2-1080x1080.png)
 
 ## Main Components
 | Function | Part |
