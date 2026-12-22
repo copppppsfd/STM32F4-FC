@@ -1,23 +1,33 @@
 # STM32F4 Flight Controller
 
-A flight controller based on the STM32F4 microcontroller, built for research.
+A custom flight controller based on the STM32F405, built for research.
 
 > **Warning:** Experimental, work in progress. Remove the propellers when flashing or bench testing.
 
-## Features
+## Hardware
+| Function | Part |
+|---|---|
+| MCU | STM32F405RGTx |
+| IMU | BMI270 |
+| Flash memory | W25Q128JVPIQ |
+| Buck converter | TPS54331 |
+| 3.3 V regulator | MIC5219-3.3 |
+| 1.8 V regulator | ME6211C18 |
+| USB | USB-C with USBLC6-2SC6 ESD protection |
+| Crystals | 8 MHz and 32.768 kHz |
+
+## Connections
+- 4 motor pads (M1 to M4)
+- 2 serial ports (TX1/RX1, TX3/RX3)
+- I2C (SCL1/SDA1)
+- SWD test points and USB-C
+
+## Firmware Status
 - [ ] IMU reading and sensor fusion
 - [ ] PID stabilization (roll, pitch, yaw)
 - [ ] RC receiver input
 - [ ] ESC / motor output
 - [ ] Arming and failsafe
-
-## Hardware
-| Part | Model |
-|---|---|
-| MCU | STM32F4 (add exact part) |
-| IMU | TBD |
-| Receiver | TBD |
-| ESC / Motors | TBD |
 
 ## Getting Started
 1. Clone the repository:
