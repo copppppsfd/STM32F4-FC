@@ -2,8 +2,6 @@
 
 A custom flight controller PCB based on the STM32F405, designed for research.
 
-> **Warning:** Experimental hardware. Check the board for shorts before powering it, and remove the propellers during bench testing.
-
 ## Main Components
 | Function | Part |
 |---|---|
